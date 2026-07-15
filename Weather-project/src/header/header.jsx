@@ -3,15 +3,19 @@ import "./header.css";
 const Header = () => {
   return(
     <>
-    <header>
-    <h2>24/7 Forecast</h2>
+    <header className="header">
+      <div className="container">
+
+    <h2 className="header-title">24/7 Forecast</h2>
     <ul className="header-list">
      <li className="header-item">Home</li>
      <li className="header-item">Who we are</li>
      <li className="header-item">Contacts</li>
      <li className="header-item">Menu</li>
-     <button className="header-button">sign up</button>
+     
     </ul>
+    <button className="header-button">sign up</button>
+    </div>
     </header>
     </>
   )
