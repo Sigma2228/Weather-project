@@ -15,21 +15,36 @@ const Hero = () => {
 
     return (
         <>
-            <h1>Weather dashboard</h1>
-            <p>Create your personal list of
+        <section className="hero">
+            <div className="container">
+            <h1 className="hero-title">Weather dashboard</h1>
+            
+                <div className="year-desc-day-wrap">
+                    <p className="hero-desc">Create your personal list of
                 favorite cities and always be aware
                 of the weather.</p>
-            <h5>October 2023</h5>
-            <h5>Friday 13</h5>
+                <div className="line"></div>
+                <div className="year-day-wrap">
+            <h5 className="hero-year">October 2023</h5>
+            
+            <h5 className="hero-day">Friday 13</h5>
+            </div>
+            </div>
 
             <form action="" onSubmit={handleSubmit}>
+                <div className="button-wrap">
                 <input
+                className="hero-input"
+                placeholder="Search location..."
                     value={query}
                     type="text"
                     onChange={e => setQuery(e.target.value)}
                 />
-                <button type="submit" onClick={RenderWeather}>Search</button>
+                <button className="hero-button" type="submit" onClick={RenderWeather}></button>
+                </div>
             </form>
+            </div>
+            </section>
         </>
     )
 }

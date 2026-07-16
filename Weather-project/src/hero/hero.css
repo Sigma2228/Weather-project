@@ -1,0 +1,88 @@
+.hero {
+    background-image: url('../img/hero-background.png');
+    background-repeat: no-repeat;
+    background-size: auto;
+    background-position: top center;
+}
+.hero .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-direction: column;
+    min-height: 500px;
+}
+.hero-title {
+    color: #FFFFFF;
+    font-size: 72px;
+    font-family: "Hanken Grotesk", sans-serif;
+    font-weight: 700;
+    line-height: 80px;
+}
+.hero-desc {
+    font-family: "Hanken Grotesk", sans-serif;
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 28px;
+    color: #FFFFFF
+}
+.hero-year {
+    font-family: "Hanken Grotesk", sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 32px;
+    color: #FFFFFF
+}
+.hero-day {
+    font-family: "Hanken Grotesk", sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 28px;
+    color: #FFFFFF
+}
+.button-wrap {
+position: relative;
+}
+.hero-input {
+    border: none;
+    border-radius: 3px;
+    width: 516px;
+    height: 46px;
+    font-family: 'Manrope', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    padding-left: 15px;
+}
+.line {
+    background-color: gray;
+    width: 1px;
+    height: 84px;
+    margin-right: 50px;
+    margin-left: 20px;
+}
+.hero-input:focus {
+    outline: none;
+}
+.hero-button {
+    width: 30px;
+    height: 30px;
+    position: absolute;
+    border: none;
+    background-color: #FF8C00;
+    border-radius: 3px;
+    right: 1%;
+    cursor: pointer;
+    background-position: center;
+    background-image: url('../img/search-icon.png');
+    background-size: 18px 18px;
+    background-repeat: no-repeat;
+    top: 17%;
+}
+.year-desc-day-wrap {
+    display: flex;
+    flex-direction: row;
+    max-width: 500px;
+}
+.year-day-wrap {
+    display: flex;
+    flex-direction: column;
+}
