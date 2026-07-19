@@ -1,0 +1,25 @@
+.card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #F9F9FB;
+    width: 357px;
+    height: 495px;
+    border-radius: 3px;
+}
+.card-wrap {
+    display: flex;
+    gap: 15px;
+}
+.card-time {
+    font-family: 'Hanken Grotesk', sans-serif;
+    font-size: 32px;
+    font-weight: 500;
+    line-height: 40px;
+}
+.card-temperature {
+    font-family: 'Hanken Grotesk', sans-serif;
+    font-size: 72px;
+    font-weight: 600;
+}
