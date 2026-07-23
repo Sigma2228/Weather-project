@@ -1,27 +1,60 @@
-import React, { useContext } from "react";
+import React, { useContext, useState } from "react";
+import sun from '../img/sun-icon.png'
+import cloud from '../img/cloud.png'
+import rain from '../img/heavy-rain.png'
 import './renderweather.css'
 import { WeatherContext } from "../Context/WeatherContext";
+import SeeMore from "./See-More";
+
+const strokeToIcon = (weather) => {
+    switch (weather) {
+        case "Clear":
+            return <img src={sun} alt="" />;
+        case "Rain":
+            return <img src={rain} alt="" />;
+        case "Clouds":
+            return <img src={cloud} alt="" />
+    }
+}
 
 const RenderWeather = () => {
-    const { cities } = useContext(WeatherContext);
- return (
-    
-    <>
-    <ul style={{listStyle: 'none'}}>
-        <div className="card-wrap">
-        {cities.map(city => (
-            <li key={city.id}><div className="card">
-                <h5 className="card-time">14:00</h5>
-                <h5 className="card-city">{city.name}</h5>
-                <h5 className="card-country">{city.sys.country}</h5>
-                
-                <h5 className="card-weather">{city.weather.main}</h5>
-                <h5 className="card-temperature">{city.main.temp}°C</h5>
-                </div></li>
-        ))}
-        </div>
-    </ul>
-    </>
- )
+    const { cities, removeCity } = useContext(WeatherContext);
+      const [selectedCity, setSelectedCity] = useState(null);
+    return (
+
+        <>
+            <ul style={{ listStyle: 'none' }}>
+                <div className="card-wrap">
+                    {cities.map(city => (
+                        <li key={city.id}><div className="card">
+                            <div className="country-city">
+                                <h5 className="card-city">{city.name}</h5>
+                                <h5 className="card-country">{city.sys.country}</h5>
+                            </div>
+                            <h5 className="card-time">14:00</h5>
+                            <h5 className="card-icon">{strokeToIcon(city.weather[0].main)}</h5>
+
+
+
+
+                            <h5 className="card-temperature">{city.main.temp}°C</h5>
+                            <div className="buttons">
+                                <button
+                                    className="see-more"
+                                    onClick={() => setSelectedCity(city)}
+                                >
+                                    SEE MORE
+                                </button>
+                                <button className="delete-button" onClick={() => removeCity(city.id)}></button>
+                            </div>
+                        </div></li>
+                    ))}
+                </div>
+            </ul>
+            {selectedCity && (
+                <SeeMore city={selectedCity} />
+            )}
+        </>
+    )
 }
 export default RenderWeather

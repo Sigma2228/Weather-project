@@ -2,6 +2,8 @@ import React, { useState, useEffect } from "react"
 import { WeatherContext } from "./WeatherContext"
 import { fetchCity } from "../API/API"
 
+ 
+
 const WeatherProvider = ({ children }) => {
     const [cities, setCities] = useState(() => {
         const savedCities = localStorage.getItem("cities");
@@ -19,9 +21,17 @@ const WeatherProvider = ({ children }) => {
     useEffect(() => {
         localStorage.setItem("cities", JSON.stringify(cities));
     }, [cities]);
+    
+    const removeCity = (id) => {
+  setCities(prev => prev.filter(city => city.id !== id));
+};
     return (
         <>
-            <WeatherContext.Provider value={{ cities, getCity }}>
+           
+
+<WeatherContext.Provider
+  value={{ cities, getCity, removeCity }}
+>
                 {children}
             </WeatherContext.Provider>
         </>
