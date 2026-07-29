@@ -5,12 +5,24 @@ import RenderWeather from "../API/RenderWeather";
 
 const Hero = () => {
     const [query, setQuery] = useState('')
-    const {getCity} = useContext(WeatherContext)
+    const {getCity, cities} = useContext(WeatherContext)
 
     const handleSubmit = (e) => {
         e.preventDefault()
-        getCity(query)
+        const result = cities.some(city =>
+  city.name.toLowerCase() === query.toLowerCase()
+);
+
+if(result) {
+    console.log("місто вже є")
+    return
+}
+
+else {
+    getCity(query)
+}
     }
+    
 
 
     return (
@@ -40,7 +52,7 @@ const Hero = () => {
                     type="text"
                     onChange={e => setQuery(e.target.value)}
                 />
-                <button className="hero-button" type="submit" onClick={RenderWeather}></button>
+                <button className="hero-button" type="submit"></button>
                 </div>
             </form>
             </div>

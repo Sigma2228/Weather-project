@@ -1,0 +1,39 @@
+.see-more-wrap {
+    background-color: #F4F2FD;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    padding: 50px;
+    border-radius: 7px;
+}
+.see-more-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 45px;
+    background-color: #F9F9FB;
+    width: 325px;
+    height: 155px;
+    border: 2px solid #E4E4E7;
+    border-radius: 5px;
+}
+.see-more-title {
+    color: #5F5E5E;
+    font-family: 'Manrope', sans-serif;
+    font-weight: 600;
+    font-size: 12px;
+    line-height: 16px;
+}
+.see-more-value {
+    color: #1A1B22;
+    font-family: "Hanken Grotesk", sans-serif;
+    font-size: 20px;
+    line-height: 28px;
+    font-weight: 700;
+}
+.icon {
+    margin-top: 40px;
+    width: 40px;
+    height: 34px;
+}

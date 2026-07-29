@@ -29,7 +29,7 @@
 }
 .buttons {
     display: flex;
-    gap: 100px;
+    gap: 80px;
 }
 .country-city {
     display: flex;
@@ -64,4 +64,19 @@
     background-size: contain;
     border: none;
     cursor: pointer;
+}
+.icon {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+}
+.update-button {
+    width: 28px;
+    height: 28px;
+    background-repeat: no-repeat;
+    background-image: url('../img/undo.png');
+    background-size: contain;
+    border: none;
+    cursor: pointer;
+
 }

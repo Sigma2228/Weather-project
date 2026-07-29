@@ -9,16 +9,18 @@ import SeeMore from "./See-More";
 const strokeToIcon = (weather) => {
     switch (weather) {
         case "Clear":
-            return <img src={sun} alt="" />;
+            return <img className="icon" src={sun} alt="" />;
         case "Rain":
-            return <img src={rain} alt="" />;
+            return <img className="icon" src={rain} alt="" />;
         case "Clouds":
-            return <img src={cloud} alt="" />
+            return <img className="icon" src={cloud} alt="" />
     }
 }
 
+
+
 const RenderWeather = () => {
-    const { cities, removeCity } = useContext(WeatherContext);
+    const { cities, removeCity, updateCard } = useContext(WeatherContext);
       const [selectedCity, setSelectedCity] = useState(null);
     return (
 
@@ -31,21 +33,22 @@ const RenderWeather = () => {
                                 <h5 className="card-city">{city.name}</h5>
                                 <h5 className="card-country">{city.sys.country}</h5>
                             </div>
-                            <h5 className="card-time">14:00</h5>
-                            <h5 className="card-icon">{strokeToIcon(city.weather[0].main)}</h5>
+                            <h5 className="card-time">{city.date}</h5>
+                            {strokeToIcon(city.weather[0].main)}
 
 
 
 
-                            <h5 className="card-temperature">{city.main.temp}°C</h5>
+                            <h5 className="card-temperature">{Math.round(city.main.temp)}°C</h5>
                             <div className="buttons">
+                                <button className="delete-button" onClick={() => removeCity(city.id)}></button>
+                                <button className="update-button" onClick={() => updateCard(city.id, city.name)}></button>
                                 <button
                                     className="see-more"
                                     onClick={() => setSelectedCity(city)}
                                 >
                                     SEE MORE
                                 </button>
-                                <button className="delete-button" onClick={() => removeCity(city.id)}></button>
                             </div>
                         </div></li>
                     ))}
