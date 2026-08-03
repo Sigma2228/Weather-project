@@ -1,0 +1,62 @@
+.five-day {
+    display: flex;
+    align-items: center;
+    min-height: 500px;
+    background-color: #F4F2FD;
+}
+
+.five-day-title {
+    font-family: 'Hanken Grotesk', sans-serif;
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 28px;
+    margin-top: 48px;
+    margin-bottom: 48px;
+}
+
+.five-day-list {
+    
+    
+    list-style: none;
+}
+.icon {
+    margin-top: 0;
+}
+.five-day-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #FFFFFF;
+    width: 1050px;
+    height: 72px;
+    margin-bottom: 10px;
+    border: none;
+    border-radius: 8px;
+}
+.item-date {
+    color: #1A1B22;
+    font-family: 'Manrope', sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 16px;
+    margin-left: 24px;
+}
+.temp-wrap {
+    font-family: 'Manrope', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.weather-desc {
+    color: #5F5E5E;
+    font-family: 'Manrope', sans-serif;
+    font-size: 14px;
+    line-height: 20px;
+    margin-right: 24px;
+}
+.max-temp {
+    margin-left: 18px;
+}

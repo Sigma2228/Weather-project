@@ -8,6 +8,7 @@ import pressure from '../img/pressure.png'
 import temperature from '../img/temperaturerange.png'
 import humidity from '../img/humidity.png'
 import visibility from '../img/visibility.png'
+import FiveDayWeather from "../FiveDay-Weather/FiveDayWeather";
 
 const SeeMore = ({ city }) => {
     console.log(city)
@@ -60,6 +61,7 @@ const SeeMore = ({ city }) => {
       </div>
     </div>
     <HourlyChart forecast={city.forecast} />
+    <FiveDayWeather forecast={city.forecast} />
         </>
     )
 }

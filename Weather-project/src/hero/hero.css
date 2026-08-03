@@ -1,7 +1,7 @@
 .hero {
     background-image: url('../img/hero-background.png');
     background-repeat: no-repeat;
-    background-size: auto;
+    background-size: cover;
     background-position: top center;
 }
 .hero .container {

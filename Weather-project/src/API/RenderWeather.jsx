@@ -23,8 +23,9 @@ const RenderWeather = () => {
     const { cities, removeCity, updateCard } = useContext(WeatherContext);
       const [selectedCity, setSelectedCity] = useState(null);
     return (
-
+ 
         <>
+        <div className="container">
             <ul style={{ listStyle: 'none' }}>
                 <div className="card-wrap">
                     {cities.map(city => (
@@ -54,6 +55,7 @@ const RenderWeather = () => {
                     ))}
                 </div>
             </ul>
+            </div>
             {selectedCity && (
                 <SeeMore city={selectedCity} />
             )}

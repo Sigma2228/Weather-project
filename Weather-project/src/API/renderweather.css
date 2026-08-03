@@ -7,6 +7,8 @@
     width: 357px;
     height: 495px;
     border-radius: 3px;
+    border: 2px solid #E4E4E7;
+    margin: 25px;
 }
 .card-wrap {
     display: flex;
