@@ -4,6 +4,7 @@ import Hero from './hero/Hero'
 import RenderWeather from './API/RenderWeather'
 import HourlyChart from './Chart/Chart'
 import SeeMore from './API/See-More'
+import RenderNews from './API/RenderNews'
 
 function App() {
 
@@ -12,6 +13,7 @@ function App() {
     <Header />
     <Hero />
     <RenderWeather/>
+    <RenderNews />
     </>
   )
 }

@@ -1,7 +1,6 @@
 import React, { useState, useEffect } from "react"
 import { WeatherContext } from "./WeatherContext"
-import { fetchCity, fetchForecast } from "../API/API"
-
+import { fetchCity, fetchForecast, fetchNews } from "../API/API"
 function getCityTimeUniversal(timezoneInput) {
   const now = new Date();
 
@@ -34,21 +33,26 @@ function getCityTimeUniversal(timezoneInput) {
 }
 
 const WeatherProvider = ({ children }) => {
+    const [news, setNews] = useState([])
+
     const [cities, setCities] = useState(() => {
         const savedCities = localStorage.getItem("cities");
+        
         return savedCities ? JSON.parse(savedCities) : [];
     });
-    console.log(cities)
     const getCity = async (query) => {
+        
         try {
             const city = await fetchCity(query);
             const forecast = await fetchForecast(query);
+            const news = await fetchNews(query)
+            setNews(news);
+    
 
 
-            console.log(city.timezone)
             const date = getCityTimeUniversal(city.timezone)
             const newCity = {
-                ...city, date, forecast 
+                ...city, date, forecast , news
             }
             setCities(prev => [...prev,newCity]);
 
@@ -64,10 +68,10 @@ const WeatherProvider = ({ children }) => {
         try {
             const city = await fetchCity(query);
               const forecast = await fetchForecast(query);
-            console.log(city.timezone)
+              const news = await fetchNews(query)
             const date = getCityTimeUniversal(city.timezone)
             const newCity = {
-                ...city, date, forecast 
+                ...city, date, forecast , news
             }
             setCities(prev => prev.map(city => city.id !== id ? city : newCity))
 
@@ -82,14 +86,12 @@ const WeatherProvider = ({ children }) => {
     };
     return (
         <>
-
-
             <WeatherContext.Provider
-                value={{ cities, getCity, removeCity, updateCard }}
+                value={{ cities, news, getCity, removeCity, updateCard}}
             >
                 {children}
             </WeatherContext.Provider>
         </>
     )
 }
-export default WeatherProvider
+export default WeatherProvider 

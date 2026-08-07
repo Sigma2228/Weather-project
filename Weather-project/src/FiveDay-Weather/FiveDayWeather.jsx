@@ -74,7 +74,7 @@ const FiveDayWeather = ({ forecast }) => {
           {fiveDays.map((item) => (
             // В OpenWeather немає item.id, використовуємо унікальний timestamp item.dt
             <li key={item.dt} className="five-day-item">
-              <h5 className="item-date">{formatDate(item.dt_txt)}</h5>   <div className="temp-wrap"> {strokeToIcon(item.weather[0].main)} <h5 className="max-temp">  {Math.round(item.main.temp_max)}</h5><h5 className="min-temp">/{Math.round(item.main.temp_min)}°C</h5></div> {strokeToText(item.weather[0].main)} 
+              <h5 className="item-date">{formatDate(item.dt_txt)}</h5>   <div className="temp-wrap"> {strokeToIcon(item.weather[0].main)} <h5 className="max-temp">  {Math.round(item.main.temp_max)}</h5><h5 className="min-temp">/{Math.round(item.main.temp_min)}°C</h5></div> {strokeToText(item.weather[0].main)}
             </li>
           ))}
         </ul>
