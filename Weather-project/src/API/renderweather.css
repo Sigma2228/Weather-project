@@ -82,3 +82,94 @@
     cursor: pointer;
 
 }
+
+
+
+/* ===== TABLET ===== */
+
+@media (max-width: 900px) {
+    .card {
+        width: 320px;
+        height: 460px;
+        margin: 15px;
+    }
+
+    .card-temperature {
+        font-size: 60px;
+    }
+
+    .card-time {
+        font-size: 28px;
+        line-height: 34px;
+    }
+
+    .country-city {
+        width: 100%;
+        justify-content: space-between;
+        gap: 100px;
+        padding: 0 25px;
+    }
+
+    .buttons {
+        gap: 50px;
+    }
+}
+
+
+/* ===== MOBILE ===== */
+
+@media (max-width: 600px) {
+    .card {
+        width: 100%;
+        max-width: 340px;
+        height: 430px;
+        margin: 15px 0;
+    }
+
+    .card-wrap {
+        gap: 10px;
+    }
+
+    .card-time {
+        font-size: 25px;
+        line-height: 30px;
+    }
+
+    .card-temperature {
+        font-size: 52px;
+        line-height: 60px;
+    }
+
+    .card-icon {
+        width: 40px;
+        height: 40px;
+    }
+
+    .icon {
+        width: 80px;
+        height: 80px;
+    }
+
+    .buttons {
+        width: 100%;
+        justify-content: space-between;
+        padding: 0 30px;
+        gap: 0;
+    }
+
+    .country-city {
+        width: 100%;
+        padding: 0 25px;
+        justify-content: space-between;
+        gap: 0;
+    }
+
+    .card-city,
+    .card-country {
+        font-size: 14px;
+    }
+
+    .see-more {
+        width: 100px;
+    }
+}

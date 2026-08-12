@@ -60,3 +60,80 @@
 .max-temp {
     margin-left: 18px;
 }
+
+
+
+
+
+/* ===== TABLET ===== */
+
+@media (max-width: 1100px) {
+    .five-day {
+        padding: 0 20px;
+    }
+
+    .five-day-item {
+        width: 100%;
+    }
+
+    .five-day-title {
+        margin-top: 40px;
+        margin-bottom: 40px;
+    }
+}
+
+
+/* ===== MOBILE ===== */
+
+@media (max-width: 600px) {
+    .five-day {
+        min-height: auto;
+        padding: 30px 15px 40px;
+    }
+
+    .five-day-title {
+        font-size: 21px;
+        line-height: 26px;
+        margin-top: 20px;
+        margin-bottom: 25px;
+    }
+
+    .five-day-list {
+        width: 100%;
+        padding: 0;
+        margin: 0;
+    }
+
+    .five-day-item {
+        width: 100%;
+        height: 65px;
+        margin-bottom: 8px;
+        border-radius: 7px;
+    }
+
+    .item-date {
+        font-size: 11px;
+        line-height: 15px;
+        margin-left: 12px;
+    }
+
+    .temp-wrap {
+        font-size: 14px;
+        line-height: 20px;
+    }
+
+    .max-temp {
+        margin-left: 10px;
+    }
+
+    .weather-desc {
+        font-size: 12px;
+        line-height: 17px;
+        margin-right: 12px;
+    }
+
+    .icon {
+        width: 35px;
+        height: 35px;
+    }
+}
