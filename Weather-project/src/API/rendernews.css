@@ -1,0 +1,43 @@
+
+.article-img {
+    width: 302px;
+    height: 262px;
+    border-radius: 8px;
+}
+.article-text {
+    font-family: 'Manrope', sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 20px;
+}
+.article-list {
+    max-width: 1200px;
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+}
+.article-list li {
+    width: 362px;
+}
+.article-title {
+    font-family: 'Hanken Grotesk';
+    font-weight: 500;
+    font-size: 32px;
+    line-height: 40px;
+    margin-bottom: 48px;
+}
+.load-more {
+    font-weight: 600;
+    font-size: 12px;
+    line-height: 16px;
+    border: none;
+    font-family: 'Manrope', sans-serif;
+    color: #FFFFFF;
+    border-radius: 8px;
+    background-color: #FF8C00;
+    width: 154px;
+    height: 40px;
+    margin-top: 60px;
+    margin-bottom: 60px;
+    cursor: pointer;
+}

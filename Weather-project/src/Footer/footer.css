@@ -1,0 +1,73 @@
+.footer {
+    background-color: #FF8C00;
+    padding: 50px;
+}
+.footer .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.footer-title {
+    font-family: 'Hanken Grotesk', sans-serif;
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 40px;
+    color: #623200;
+    margin: 0;
+    padding: 0;
+}
+.footer-span {
+    width: 310px;
+    font-family: 'Manrope', sans-serif;
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 20px;
+    color: #623200;
+    margin-top: 24px;
+}
+.footer-desc {
+    display: flex;
+    flex-direction: column;
+}
+.address {
+    display: flex;
+    flex-direction: column;
+}
+.address-title {
+    font-family: 'Manrope', sans-serif;
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 16px;
+    color: #623200;
+    letter-spacing: 1.2px;
+    margin-bottom: 12px;
+}
+.address-desc {
+    font-family: 'Manrope', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 20px;
+    color: #623200;
+    
+}
+.contact-us-title {
+    font-family: 'Manrope', sans-serif;
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 16px;
+    color: #623200;
+    letter-spacing: 1.2px;
+    margin-bottom: 12px;
+}
+.footer-list {
+    display: flex;
+    gap: 24px;
+    list-style: none;
+}
+.footer-item {
+    font-family: 'Manrope', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 20px;
+    color: #623200;
+}
